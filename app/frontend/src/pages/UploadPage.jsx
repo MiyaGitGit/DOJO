@@ -34,7 +34,13 @@ export default function UploadPage() {
       return
     }
 
-    const chemin = `${user.id}/${crypto.randomUUID()}-${fichier.name}`
+    // Supabase Storage refuse les accents et certains caractères spéciaux dans les clés
+    // ("Invalid key") : on assainit le nom pour le chemin, le nom d'origine reste dans nom_fichier.
+    const nomAssaini = fichier.name
+      .normalize('NFD')
+      .replace(/[̀-ͯ]/g, '')
+      .replace(/[^A-Za-z0-9._-]+/g, '_')
+    const chemin = `${user.id}/${crypto.randomUUID()}-${nomAssaini}`
 
     try {
       setEtape(ETAPES.UPLOAD)
