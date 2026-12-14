@@ -43,10 +43,13 @@ Jalons (2026-2027, « S2 » = 2e semaine du mois) :
 |---|---|
 | Novembre 2026, S2 | Portée et stratégie de développement |
 | Novembre 2026, S4 | Présentation de l'architecture (flux) |
-| Décembre 2026, S4 | Prototype DOJO v2 |
-| Janvier 2027, S4 | Déploiement DOJO v2 ; stratégie DOJO v3 |
-| Février 2027, S4 | Prototype DOJO v3 |
-| Mars 2027, S4 | Déploiement DOJO v3 |
+| Fin janvier 2027 (reporté, prévu en décembre 2026, S4) | Prototype DOJO v2 |
+| Février 2027, S4 (reporté, prévu en janvier 2027, S4) | Déploiement DOJO v2 ; stratégie DOJO v3 |
+| Mars 2027, S4 (reporté, prévu en février 2027, S4) | Prototype DOJO v3 |
+| Avril 2027, S4 (reporté, prévu en mars 2027, S4) | Déploiement DOJO v3 |
+
+Échéancier reporté le 2026-12-14 (charge de Julien sur un autre projet ; direction de Miyagi
+avisée) : prototype v2 à la fin janvier 2027, puis décalage d'un mois des jalons suivants.
 
 **Transfert vers Wrike (dépriorisé)** : transfert manuel des données de l'AO vers Wrike, déclenché
 par un humain après lecture de l'analyse (bouton "Transférer vers Wrike"). Le code est en place

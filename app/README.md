@@ -107,6 +107,6 @@ Rien à faire maintenant, mais à garder en tête si Miyagi approuve le projet e
 
 Feuille de route en versions ; détail et jalons dans [`../CLAUDE.md`](../CLAUDE.md).
 
-- **DOJO v2** (prototype décembre 2026, déploiement janvier 2027) : ébauches d'offres de services (ODS) et de réponses aux AO, à partir de la transcription d'un appel de prise de besoin ou d'un document d'AO, du formulaire Miyagi, du profil client et de la bibliothèque Miyagi
-- **DOJO v3** (prototype février 2027, déploiement mars 2027) : portail des demandes de formation (collecte, analyse des besoins, chartes, devis sommaires, estimations d'efforts), d'abord à l'interne chez Miyagi
+- **DOJO v2** (prototype fin janvier 2027, déploiement février 2027) : ébauches d'offres de services (ODS) et de réponses aux AO, à partir de la transcription d'un appel de prise de besoin ou d'un document d'AO, du formulaire Miyagi, du profil client et de la bibliothèque Miyagi
+- **DOJO v3** (prototype mars 2027, déploiement avril 2027) : portail des demandes de formation (collecte, analyse des besoins, chartes, devis sommaires, estimations d'efforts), d'abord à l'interne chez Miyagi
 - **Transfert vers Wrike (dépriorisé)** : transfert manuel des données de l'AO vers Wrike, déclenché par un humain après lecture de l'analyse (bouton "Transférer vers Wrike" sur le dashboard et la page de détail). Le code est en place (`supabase/migrations/0002_wrike_transfer.sql`, `supabase/functions/transfer-to-wrike/`), mais l'appel réel à l'API Wrike attend des prérequis côté Miyagi : token API, ID du Blueprint AO, mapping des champs personnalisés.
